@@ -5,7 +5,13 @@
         {
             "id" : "general",
             "name" : "General",
-            "icon" : "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.JJbS5aM17EzmSbcXS3f-awHaHa%3Fpid%3DApi&f=1&ipt=9405c371c415afa47b81546634e2b5d1dc39e361a3c6a572f53c2e17d1623b84&ipo=images"
+            "icon" : "https://raw.githubusercontent.com/cautionarytale09/mcpe-resource-pack-archive/refs/heads/main/archive/general/general_category_icon.png",
+            "backup-icon-links" : [
+                {
+                    "service" : "catbox",
+                    "link" : "https://files.catbox.moe/hfkhil.png"
+                }
+            ]
 
         }
     ],
@@ -14,8 +20,14 @@
             "id" : "bare-bones",
             "name" : "Bare Bones Bedrock",
             "category" : "general",
-            "icon" : "example.com",
-            "link" : "example.com/put-pack-url-here",
+            "icon" : "https://raw.githubusercontent.com/cautionarytale09/mcpe-resource-pack-archive/refs/heads/main/archive/general/bare_bones/pack_icon.png",
+            "backup-icon-links" : [
+                {
+                    "service" : "catbox",
+                    "link" : "https://files.catbox.moe/hfkhil.png"
+                }
+            ],
+            "link" : "http://raw.githubusercontent.com/cautionarytale09/mcpe-resource-pack-archive/refs/heads/main/archive/general/bare_bones/bare_bones.mcpack",
             "source" : "https://mcpedl.com/bare-bones-be/",
             "minecraft-version" : "1.21.130",
             "backup-links" : [
