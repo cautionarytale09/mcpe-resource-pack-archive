@@ -1,0 +1,13 @@
+{
+    "latest-version" : "17-12-2026/1",
+    "latest-index" : 1,
+    "versions" : [
+        {
+            "index" : 1,
+            "id" : "17-12-2026/1",
+            "url" : "example.com",
+            "push-date" : "2026-12-17T20:35:00Z",
+            "patch-notes" : "n/a"
+        }
+    ]   
+}
