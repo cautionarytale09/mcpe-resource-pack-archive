@@ -3,24 +3,25 @@
     "numerical-archive-revision" : 1,
     "categories" : [
         {
-            "id" : "test",
-            "name" : "Test",
+            "id" : "general",
+            "name" : "General",
             "icon" : "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.JJbS5aM17EzmSbcXS3f-awHaHa%3Fpid%3DApi&f=1&ipt=9405c371c415afa47b81546634e2b5d1dc39e361a3c6a572f53c2e17d1623b84&ipo=images"
 
         }
     ],
     "packs" : [
         {
-            "id" : "test-mod-1",
-            "name" : "testing",
-            "category" : "test",
+            "id" : "bare-bones",
+            "name" : "Bare Bones Bedrock",
+            "category" : "general",
             "icon" : "example.com",
             "link" : "example.com/put-pack-url-here",
             "source" : "https://mcpedl.com/bare-bones-be/",
+            "minecraft-version" : "1.21.130",
             "backup-links" : [
                 {
                     "service" : "catbox",
-                    "link" : "https://catbox.moe/test"
+                    "link" : "https://files.catbox.moe/wo8r2g.mcpack"
                 }
             ]
         }
